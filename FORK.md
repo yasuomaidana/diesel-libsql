@@ -29,7 +29,7 @@ diesel-libsql = { git = "https://github.com/yasuomaidana/diesel-libsql", tag = "
 |---|---|
 | SQLite insert semantics (no `DEFAULT` keyword, batch inserts) and the `chrono` feature | [#5](https://github.com/yackey-labs/diesel-libsql/pull/5), open |
 | `cte-ext` feature: recursive queries with `diesel-cte-ext` | [#6](https://github.com/yackey-labs/diesel-libsql/pull/6), open |
-| Diesel 2.4 and diesel-async 0.10 | Not proposed yet |
+| Diesel 2.4 and diesel-async 0.10 | [#7](https://github.com/yackey-labs/diesel-libsql/pull/7), open |
 | `diesel-cte-ext` 0.4.0, pinned to a commit until it is on crates.io | Fork only |
 | libsql 0.10, opentelemetry 0.33 and updated lock file | Not proposed yet |
 | CI on `develop`, and this file | Fork only |
