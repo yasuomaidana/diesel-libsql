@@ -11,12 +11,12 @@ categories = ["database"]
 
 [dependencies]
 diesel = { version = "2.4", features = ["i-implement-a-third-party-backend-and-opt-into-breaking-changes", "sqlite"] }
-libsql = "0.9"
+libsql = "0.10"
 tokio = { version = "1", features = ["rt-multi-thread"] }
 r2d2 = { version = "0.8", optional = true }
 diesel-async = { version = "0.10", optional = true }
 futures-util = { version = "0.3", optional = true }
-opentelemetry = { version = "0.31", optional = true }
+opentelemetry = { version = "0.33", optional = true }
 chrono = { version = "0.4", default-features = false, features = ["std", "clock"], optional = true }
 # 0.4 is not on crates.io yet; this is the 0.4.0 commit on the main branch.
 diesel-cte-ext = { git = "https://github.com/leynos/diesel-cte-ext", rev = "95ca9fdf84c161cb85ee94366e19cde982f81b14", default-features = false, optional = true }
