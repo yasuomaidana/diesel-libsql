@@ -3,6 +3,7 @@
 ### Breaking changes
 
 - require Diesel 2.4 and diesel-async 0.10; `AsyncConnection::transaction` now takes an async closure (`async |conn| { .. }`) instead of `scope_boxed`
+- require libsql 0.10 and, for the `otel` feature, opentelemetry 0.33
 
 ### Features
 
