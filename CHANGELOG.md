@@ -1,3 +1,18 @@
+## Unreleased
+
+### Breaking changes
+
+- require Diesel 2.4 and diesel-async 0.10; `AsyncConnection::transaction` now takes an async closure (`async |conn| { .. }`) instead of `scope_boxed`
+
+### Features
+
+- accept libsqlite3-sys up to 0.40
+- use diesel-cte-ext 0.4 for the `cte-ext` feature
+
+### Notes
+
+- Diesel 2.4's batch update (one `UPDATE` for many rows) is not supported on the `LibSql` backend
+
 ## 0.1.4 (2026-04-04)
 
 ### Fixes
